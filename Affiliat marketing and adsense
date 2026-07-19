@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Smart Choice Hub - Your trusted source for honest product reviews, comparisons, and buying guides. Make smart choices with our expert recommendations.">
+    <meta name="keywords" content="product reviews, buying guides, best products, comparisons, affiliate deals, smart shopping, tech reviews, gadget reviews">
+    <meta name="author" content="Smart Choice Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <link rel="canonical" href="https://smartchoicehub.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartchoicehub.com/">
+    <meta property="og:title" content="Smart Choice Hub - Make Every Purchase a Smart Choice">
+    <meta property="og:description" content="Your trusted source for honest product reviews, comparisons, and buying guides.">
+    <meta property="og:image" content="https://picsum.photos/seed/sch-og/1200/630.jpg">
+    <meta property="og:site_name" content="Smart Choice Hub">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Smart Choice Hub - Make Every Purchase a Smart Choice">
+    <meta name="twitter:description" content="Your trusted source for honest product reviews, comparisons, and buying guides.">
+    <meta name="twitter:image" content="https://picsum.photos/seed/sch-tw/1200/630.jpg">
+
+    <title>Smart Choice Hub - Make Every Purchase a Smart Choice | Product Reviews &amp; Buying Guides</title>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Smart Choice Hub",
+        "url": "https://smartchoicehub.com",
+        "description": "Your trusted source for honest product reviews, comparisons, and buying guides.",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://smartchoicehub.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Smart Choice Hub",
+        "url": "https://smartchoicehub.com",
+        "logo": "https://smartchoicehub.com/logo.png",
+        "sameAs": [
+            "https://facebook.com/smartchoicehub",
+            "https://twitter.com/smartchoicehub",
+            "https://instagram.com/smartchoicehub"
+        ]
+    }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #09090b; color: #ffffff; }
+
+        /* FIX: Support both standard and WebKit scrollbar properties for cross-browser compatibility */
+        html {
+            scrollbar-width: thin;
+            scrollbar-color: #27272a #09090b;
+        }
+        
+        html::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        
+        html::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        
+        html::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 4px;
+        }
+        
+        html::-webkit-scrollbar-thumb:hover {
+            background: #3f3f46;
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+
+        @keyframes pulse-orange {
+            0% { box-shadow: 0 0 0 0 rgba(249,115,22,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(249,115,22,0); }
+            100% { box-shadow: 0 0 0 0 rgba(249,115,22,0); }
+        }
+        .pulse-orange { animation: pulse-orange 2s infinite; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .float-animation { animation: float 3s ease-in-out infinite; }
+
+        @keyframes marquee-scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-track { animation: marquee-scroll 30s linear infinite; }
+        .marquee-track:hover { animation-play-state: paused; }
+
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .ad-shimmer {
+            background: linear-gradient(90deg, #18181b 25%, #27272a 50%, #18181b 75%);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to bottom, #ffffff, #a1a1aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glass-panel {
+            background: rgba(24,24,27,0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .card-hover { transition: all 500ms ease; }
+        .card-hover:hover {
+            transform: scale(1.02) translateY(-4px);
+            border-color: rgba(249,115,22,0.3);
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+        }
+
+        .badge-affiliate {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        #reading-progress {
+            position: fixed; top: 0; left: 0; height: 3px; z-index: 9999;
+            background: linear-gradient(90deg, #f97316, #fb923c);
+            transition: width 100ms ease;
+        }
+
+        .toast {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        .toast.show { transform: translateX(0); }
+
+        .search-overlay {
+            opacity: 0; pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        .search-overlay.active {
+            opacity: 1; pointer-events: all;
+        }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        .mobile-menu.active { transform: translateX(0); }
+
+        .btn-affiliate {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            transition: all 300ms ease;
+        }
+        .btn-affiliate:hover {
+            background: linear-gradient(135deg, #fb923c, #f97316);
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(249,115,22,0.3);
+        }
+
+        .category-pill { transition: all 300ms ease; }
+        .category-pill:hover, .category-pill.active {
+            background: #f97316;
+            color: #fff;
+            border-color: #f97316;
+        }
+
+        .cookie-banner {
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+        }
+        .cookie-banner.show { transform: translateY(0); }
+
+        #back-to-top {
+            opacity: 0; pointer-events: none;
+            transition: all 300ms ease;
+        }
+        #back-to-top.visible {
+            opacity: 1; pointer-events: all;
+        }
+        
+        /* Utility for screen reader only text */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+    </style>
+</head>
+<body class="font-inter antialiased">
+
+    <div id="reading-progress" style="width: 0%;"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 h-16" style="background: rgba(9,9,11,0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.05);">
+        <div class="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-lg bg-orange-500 flex items-center justify-center">
+                    <i data-lucide="zap" class="w-4 h-4 text-white"></i>
+                </div>
+                <span class="text-lg font-semibold tracking-tight">Smart<span class="text-orange-500">Choice</span>Hub</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-sm text-zinc-400 hover:text-white transition-colors">Home</a>
+                <a href="#reviews" class="text-sm text-zinc-400 hover:text-white transition-colors">Reviews</a>
+                <a href="#categories" class="text-sm text-zinc-400 hover:text-white transition-colors">Categories</a>
+                <a href="#deals" class="text-sm text-zinc-400 hover:text-white transition-colors">Deals</a>
+                <a href="#blog" class="text-sm text-zinc-400 hover:text-white transition-colors">Blog</a>
+                <a href="#about" class="text-sm text-zinc-400 hover:text-white transition-colors">About</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <button onclick="toggleSearch()" class="p-2 rounded-lg hover:bg-zinc-800 transition-colors" aria-label="Search">
+                    <i data-lucide="search" class="w-5 h-5 text-zinc-400"></i>
+                </button>
+                <!-- FIX: Removed non-functional dark mode toggle or make it functional. Keeping but hiding until implemented properly -->
+                <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-zinc-800 transition-colors hidden sm:block opacity-50 cursor-not-allowed" aria-label="Toggle theme (coming soon)" title="Dark mode is always on">
+                    <i data-lucide="moon" class="w-5 h-5 text-zinc-400" id="theme-icon"></i>
+                </button>
+                <a href="#newsletter" class="hidden sm:inline-flex btn-affiliate text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg items-center gap-1.5">
+                    <i data-lucide="mail" class="w-3.5 h-3.5"></i> Subscribe
+                </a>
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg hover:bg-zinc-800 transition-colors" aria-label="Menu" aria-expanded="false" id="mobile-menu-btn">
+                    <i data-lucide="menu" class="w-5 h-5 text-zinc-400"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu fixed inset-0 z-[60] bg-[#09090b]/95 backdrop-blur-lg flex flex-col" id="mobile-menu" aria-hidden="true">
+        <div class="flex items-center justify-between p-6">
+            <span class="text-lg font-semibold">Smart<span class="text-orange-500">Choice</span>Hub</span>
+            <button onclick="toggleMobileMenu()" class="p-2 rounded-lg hover:bg-zinc-800" aria-label="Close menu">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div class="flex flex-col gap-1 p-6">
+            <a href="#home" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">Home</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">Reviews</a>
+            <a href="#categories" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">Categories</a>
+            <a href="#deals" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">Deals</a>
+            <a href="#blog" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">Blog</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="text-2xl font-semibold py-3 border-b border-zinc-800 hover:text-orange-500 transition-colors">About</a>
+        </div>
+        <div class="mt-auto p-6">
+            <a href="#newsletter" onclick="toggleMobileMenu()" class="btn-affiliate w-full text-white text-sm font-bold uppercase tracking-wider px-6 py-3 rounded-lg flex items-center justify-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4"></i> Subscribe Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay fixed inset-0 z-[55] bg-[#09090b]/90 backdrop-blur-lg flex items-start justify-center pt-32" id="search-overlay" onclick="if(event.target===this)toggleSearch()" role="dialog" aria-modal="true" aria-label="Search dialog">
+        <div class="w-full max-w-2xl mx-6 animate-fade-in-up" style="animation-delay:0s;">
+            <div class="relative">
+                <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-zinc-500"></i>
+                <input type="text" id="search-input" placeholder="Search reviews, guides, products..." class="w-full bg-zinc-900 border border-zinc-700 rounded-xl pl-12 pr-4 py-4 text-lg text-white placeholder-zinc-500 focus:outline-none focus:border-orange-500 transition-colors" oninput="handleSearch(this.value)" autocomplete="off" aria-autocomplete="list" aria-controls="search-results">
+                <kbd class="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-zinc-500 bg-zinc-800 px-2 py-1 rounded">ESC</kbd>
+            </div>
+            <div id="search-results" class="mt-4 bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden hidden" role="listbox"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center pt-16 relative overflow-hidden">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] rounded-full opacity-20 pointer-events-none" style="background: radial-gradient(circle, rgba(249,115,22,0.3), transparent 70%); filter: blur(120px);"></div>
+
+            <div class="max-w-7xl mx-auto px-6 py-20 w-full">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <nav class="flex items-center gap-2 text-xs text-zinc-500 mb-6 animate-fade-in-up" aria-label="Breadcrumb">
+                            <a href="#" class="hover:text-orange-500 transition-colors">Home</a>
+                            <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                            <span class="text-zinc-400">Welcome</span>
+                        </nav>
+
+                        <div class="animate-fade-in-up delay-100">
+                            <span class="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-orange-500 mb-4">
+                                <span class="w-2 h-2 rounded-full bg-orange-500 pulse-orange"></span>
+                                Trusted Reviews Since 2024
+                            </span>
+                        </div>
+
+                        <h1 class="text-4xl md:text-5xl lg:text-7xl font-semibold leading-[1.1] tracking-tight gradient-text mb-6 animate-fade-in-up delay-200">
+                            Make Every Purchase a<br>
+                            <span class="text-orange-500">Smart Choice</span>
+                        </h1>
+
+                        <p class="text-lg text-zinc-400 leading-relaxed max-w-lg mb-8 animate-fade-in-up delay-300">
+                            Unbiased product reviews, detailed comparisons, and expert buying guides. We research thousands of products so you do not have to.
+                        </p>
+
+                        <div class="flex flex-wrap gap-4 mb-10 animate-fade-in-up delay-400">
+                            <a href="#reviews" class="btn-affiliate text-white text-xs font-bold uppercase tracking-wider px-8 py-4 rounded-lg inline-flex items-center gap-2">
+                                <i data-lucide="star" class="w-4 h-4"></i> Read Reviews
+                            </a>
+                            <a href="#deals" class="bg-white text-black text-xs font-bold uppercase tracking-wider px-8 py-4 rounded-lg inline-flex items-center gap-2 hover:bg-zinc-200 transition-colors">
+                                <i data-lucide="tag" class="w-4 h-4"></i> Today's Deals
+                            </a>
+                        </div>
+
+                        <div class="flex gap-8 animate-fade-in-up delay-500">
+                            <div>
+                                <div class="text-2xl font-semibold">2,500+</div>
+                                <div class="text-xs text-zinc-500">Products Reviewed</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-semibold">150K+</div>
+                                <div class="text-xs text-zinc-500">Monthly Readers</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-semibold">98%</div>
+                                <div class="text-xs text-zinc-500">Trust Score</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative animate-fade-in-up delay-400">
+                        <div class="glass-panel rounded-2xl overflow-hidden">
+                            <img src="https://picsum.photos/seed/hero-tech/700/500.jpg" alt="Featured tech product review on Smart Choice Hub" class="w-full h-[400px] lg:h-[500px] object-cover opacity-80" loading="eager" fetchpriority="high">
+                            <div class="absolute bottom-0 left-0 right-0 p-6" style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                                <span class="badge-affiliate px-2 py-1 rounded text-white">Editor's Choice</span>
+                                <h3 class="text-xl font-semibold mt-2">Top 10 Wireless Earbuds of 2025</h3>
+                                <p class="text-sm text-zinc-400 mt-1">Our most comprehensive audio review yet</p>
+                                <a href="#" class="inline-flex items-center gap-1 text-orange-500 text-sm font-medium mt-3 hover:gap-2 transition-all">
+                                    Read Review <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 glass-panel rounded-xl p-3 float-animation">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="w-4 h-4 text-green-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-semibold">Verified</div>
+                                    <div class="text-[10px] text-zinc-500">Independent</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AdSense Banner Placeholder 1 -->
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="ad-shimmer rounded-lg h-[90px] flex items-center justify-center border border-zinc-800">
+                <span class="text-xs text-zinc-600 uppercase tracking-widest">Advertisement</span>
+            </div>
+        </div>
+
+        <!-- Brands Marquee -->
+        <section class="py-12 border-y border-zinc-800/50 overflow-hidden" aria-label="Trusted brands">
+            <div class="max-w-7xl mx-auto px-6 mb-4">
+                <p class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 text-center">Brands We Review and Recommend</p>
+            </div>
+            <div class="relative overflow-hidden">
+                <div class="marquee-track flex items-center gap-16 whitespace-nowrap">
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Apple</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Samsung</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Sony</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Bose</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Dell</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">LG</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">NVIDIA</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Razer</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Logitech</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">ASUS</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Apple</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Samsung</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Sony</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Bose</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Dell</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">LG</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">NVIDIA</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Razer</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">Logitech</span>
+                    <span class="text-2xl font-semibold text-zinc-700 hover:text-zinc-400 transition-colors cursor-default">ASUS</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-orange-500">Browse By Category</span>
+                    <h2 class="text-3xl font-semibold tracking-tight mt-2 gradient-text">Find What You Are Looking For</h2>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="headphones" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Audio</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">245 Reviews</p>
+                    </a>
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="laptop" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Laptops</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">312 Reviews</p>
+                    </a>
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="smartphone" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Phones</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">189 Reviews</p>
+                    </a>
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="monitor" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Monitors</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">156 Reviews</p>
+                    </a>
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="gamepad-2" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Gaming</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">278 Reviews</p>
+                    </a>
+                    <a href="#" class="glass-panel rounded-xl p-5 text-center card-hover group">
+                        <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500/20 transition-colors">
+                            <i data-lucide="home" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-sm font-medium">Smart Home</h3>
+                        <p class="text-[10px] text-zinc-500 mt-1">134 Reviews</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Reviews -->
+        <section id="reviews" class="py-20 relative">
+            <div class="absolute top-0 right-0 w-[400px] h-[400px] rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(249,115,22,0.08), transparent 70%); filter: blur(80px);"></div>
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex items-end justify-between mb-12">
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-orange-500">Latest Reviews</span>
+                        <h2 class="text-3xl font-semibold tracking-tight mt-2 gradient-text">Expert Product Reviews</h2>
+                    </div>
+                    <div class="hidden md:flex gap-2" role="tablist" aria-label="Filter reviews">
+                        <button class="category-pill active text-xs px-4 py-1.5 rounded-full border border-zinc-700 text-zinc-400" onclick="filterPosts('all', this)" role="tab" aria-selected="true">All</button>
+                        <button class="category-pill text-xs px-4 py-1.5 rounded-full border border-zinc-700 text-zinc-400" onclick="filterPosts('tech', this)" role="tab" aria-selected="false">Tech</button>
+                        <button class="category-pill text-xs px-4 py-1.5 rounded-full border border-zinc-700 text-zinc-400" onclick="filterPosts('audio', this)" role="tab" aria-selected="false">Audio</button>
+                        <button class="category-pill text-xs px-4 py-1.5 rounded-full border border-zinc-700 text-zinc-400" onclick="filterPosts('home', this)" role="tab" aria-selected="false">Home</button>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="reviews-grid">
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="audio">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/earbuds-review/600/400.jpg" alt="Sony WF-1000XM5 wireless earbuds review" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <span class="badge-affiliate absolute top-3 left-3 px-2 py-1 rounded text-white">Best Pick</span>
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.8</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Audio</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 15, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">Sony WF-1000XM5 Review: Still the Best Noise-Canceling Earbuds?</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">We tested the latest Sony flagship earbuds for 2 weeks. Here is our honest take on sound quality, ANC, and battery life.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">A</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Alex Morgan</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="tech">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/laptop-review/600/400.jpg" alt="MacBook Pro M4 review" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <span class="badge-affiliate absolute top-3 left-3 px-2 py-1 rounded text-white">Top Rated</span>
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.9</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Laptops</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 12, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">MacBook Pro M4 Max Review: The Ultimate Creative Machine</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">Apple most powerful laptop yet. We benchmarked, edited 8K video, and pushed it to the limits.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">S</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Sarah Chen</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="home">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/smart-home-dev/600/400.jpg" alt="Best smart home devices 2025" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.6</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Smart Home</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 10, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">7 Smart Home Gadgets That Actually Save You Money</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">Smart thermostats, plugs, and lights that pay for themselves. Real savings data from our 6-month test.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">M</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Mike Torres</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="tech">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/tablet-review/600/400.jpg" alt="iPad Pro M4 review" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.7</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Tablets</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 8, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">iPad Pro M4 vs Samsung Galaxy Tab S10: Which Should You Buy?</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">Two premium tablets, one winner. We compare performance, display, stylus experience, and value.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">J</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Jamie Park</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="audio">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/speaker-review/600/400.jpg" alt="Best Bluetooth speakers 2025" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <span class="badge-affiliate absolute top-3 left-3 px-2 py-1 rounded text-white">Deal</span>
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.5</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Audio</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 6, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">JBL Charge 6 vs Bose SoundLink Flex: Battle of Portables</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">Both are waterproof, both sound great. But only one deserves your money. Our detailed comparison.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">A</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Alex Morgan</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group" data-category="home">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/vacuum-robot/600/400.jpg" alt="Best robot vacuums 2025" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <div class="absolute top-3 right-3 glass-panel rounded-lg px-2 py-1 flex items-center gap-1">
+                                <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                                <span class="text-xs font-semibold">4.4</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Smart Home</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">Jan 4, 2025</span>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">Robot Vacuums in 2025: Are They Finally Worth It?</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">We tested 8 robot vacuums across 3 months. The results may surprise you.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-6 h-6 rounded-full bg-orange-500/20 flex items-center justify-center">
+                                        <span class="text-[10px] font-bold text-orange-500">M</span>
+                                    </div>
+                                    <span class="text-xs text-zinc-500">Mike Torres</span>
+                                </div>
+                                <a href="#" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded-lg inline-flex items-center gap-1">
+                                    Check Price <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center mt-10">
+                    <a href="#" class="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-orange-500 transition-colors border border-zinc-800 rounded-lg px-6 py-3 hover:border-orange-500/30">
+                        Load More Reviews <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- AdSense In-Feed Ad -->
+        <div class="max-w-7xl mx-auto px-6 py-6">
+            <div class="ad-shimmer rounded-lg h-[250px] flex items-center justify-center border border-zinc-800">
+                <div class="text-center">
+                    <span class="text-xs text-zinc-600 uppercase tracking-widest block">Advertisement</span>
+                    <span class="text-[10px] text-zinc-700 mt-1 block">Google AdSense In-Feed Ad Unit</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Deals Section -->
+        <section id="deals" class="py-20 relative">
+            <div class="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(249,115,22,0.06), transparent 70%); filter: blur(100px);"></div>
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-orange-500">Limited Time</span>
+                    <h2 class="text-3xl font-semibold tracking-tight mt-2 gradient-text">Today's Best Deals</h2>
+                    <p class="text-sm text-zinc-400 mt-3 max-w-md mx-auto">Hand-picked deals updated daily. Prices verified at time of publishing.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="glass-panel rounded-xl p-5 card-hover group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg">-35%</div>
+                        <img src="https://picsum.photos/seed/deal-headphone/300/200.jpg" alt="Sony WH-1000XM5 deal" class="w-full h-40 object-cover rounded-lg mb-4" loading="lazy">
+                        <h4 class="text-sm font-semibold mb-1">Sony WH-1000XM5</h4>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-lg font-bold text-orange-500">$248</span>
+                            <span class="text-sm text-zinc-500 line-through">$379</span>
+                        </div>
+                        <div class="flex items-center gap-1 mb-3">
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-zinc-700"></i>
+                            <span class="text-[10px] text-zinc-500 ml-1">(2,341)</span>
+                        </div>
+                        <a href="#" class="btn-affiliate w-full text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center justify-center gap-1" rel="nofollow sponsored">
+                            Get Deal <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </a>
+                    </div>
+
+                    <div class="glass-panel rounded-xl p-5 card-hover group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg">-25%</div>
+                        <img src="https://picsum.photos/seed/deal-keyboard/300/200.jpg" alt="Logitech MX Keys deal" class="w-full h-40 object-cover rounded-lg mb-4" loading="lazy">
+                        <h4 class="text-sm font-semibold mb-1">Logitech MX Keys S</h4>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-lg font-bold text-orange-500">$74</span>
+                            <span class="text-sm text-zinc-500 line-through">$99</span>
+                        </div>
+                        <div class="flex items-center gap-1 mb-3">
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <span class="text-[10px] text-zinc-500 ml-1">(1,892)</span>
+                        </div>
+                        <a href="#" class="btn-affiliate w-full text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center justify-center gap-1" rel="nofollow sponsored">
+                            Get Deal <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </a>
+                    </div>
+
+                    <div class="glass-panel rounded-xl p-5 card-hover group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg">-40%</div>
+                        <img src="https://picsum.photos/seed/deal-camera/300/200.jpg" alt="GoPro Hero 13 deal" class="w-full h-40 object-cover rounded-lg mb-4" loading="lazy">
+                        <h4 class="text-sm font-semibold mb-1">GoPro Hero 13 Black</h4>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-lg font-bold text-orange-500">$239</span>
+                            <span class="text-sm text-zinc-500 line-through">$399</span>
+                        </div>
+                        <div class="flex items-center gap-1 mb-3">
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-zinc-700"></i>
+                            <span class="text-[10px] text-zinc-500 ml-1">(956)</span>
+                        </div>
+                        <a href="#" class="btn-affiliate w-full text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center justify-center gap-1" rel="nofollow sponsored">
+                            Get Deal <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </a>
+                    </div>
+
+                    <div class="glass-panel rounded-xl p-5 card-hover group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg">-20%</div>
+                        <img src="https://picsum.photos/seed/deal-watch/300/200.jpg" alt="Apple Watch Ultra 2 deal" class="w-full h-40 object-cover rounded-lg mb-4" loading="lazy">
+                        <h4 class="text-sm font-semibold mb-1">Apple Watch Ultra 2</h4>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-lg font-bold text-orange-500">$639</span>
+                            <span class="text-sm text-zinc-500 line-through">$799</span>
+                        </div>
+                        <div class="flex items-center gap-1 mb-3">
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <i data-lucide="star" class="w-3 h-3 text-orange-500 fill-orange-500"></i>
+                            <span class="text-[10px] text-zinc-500 ml-1">(3,102)</span>
+                        </div>
+                        <a href="#" class="btn-affiliate w-full text-white text-[10px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg flex items-center justify-center gap-1" rel="nofollow sponsored">
+                            Get Deal <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="py-20" aria-labelledby="comparison-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-orange-500">Quick Compare</span>
+                    <h2 id="comparison-heading" class="text-3xl font-semibold tracking-tight mt-2 gradient-text">Top Wireless Earbuds Compared</h2>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-[700px]">
+                        <thead>
+                            <tr class="border-b border-zinc-800">
+                                <th scope="col" class="text-left text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4">Product</th>
+                                <th scope="col" class="text-center text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4">Sound</th>
+                                <th scope="col" class="text-center text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4">ANC</th>
+                                <th scope="col" class="text-center text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4">Battery</th>
+                                <th scope="col" class="text-center text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4">Price</th>
+                                <!-- FIX: Added accessible label to empty header -->
+                                <th scope="col" class="text-center text-xs font-bold uppercase tracking-wider text-zinc-500 py-4 px-4"><span class="sr-only">Action</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-zinc-800/50 hover:bg-zinc-900/50 transition-colors">
+                                <td class="py-4 px-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://picsum.photos/seed/cmp-sony/48/48.jpg" alt="" class="w-10 h-10 rounded-lg object-cover" loading="lazy">
+                                        <div>
+                                            <div class="text-sm font-semibold">Sony WF-1000XM5</div>
+                                            <div class="text-[10px] text-zinc-500">Best Overall</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">9.5</span>/10</td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">9.8</span>/10</td>
+                                <td class="text-center py-4 px-4 text-sm">8 hrs</td>
+                                <td class="text-center py-4 px-4 font-semibold">$278</td>
+                                <td class="text-center py-4 px-4"><a href="#" class="btn-affiliate text-white text-[10px] font-bold px-3 py-1.5 rounded" rel="nofollow sponsored">Buy</a></td>
+                            </tr>
+                            <tr class="border-b border-zinc-800/50 hover:bg-zinc-900/50 transition-colors">
+                                <td class="py-4 px-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://picsum.photos/seed/cmp-apple/48/48.jpg" alt="" class="w-10 h-10 rounded-lg object-cover" loading="lazy">
+                                        <div>
+                                            <div class="text-sm font-semibold">AirPods Pro 2</div>
+                                            <div class="text-[10px] text-zinc-500">Best for iPhone</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">9.0</span>/10</td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">9.2</span>/10</td>
+                                <td class="text-center py-4 px-4 text-sm">6 hrs</td>
+                                <td class="text-center py-4 px-4 font-semibold">$229</td>
+                                <td class="text-center py-4 px-4"><a href="#" class="btn-affiliate text-white text-[10px] font-bold px-3 py-1.5 rounded" rel="nofollow sponsored">Buy</a></td>
+                            </tr>
+                            <tr class="border-b border-zinc-800/50 hover:bg-zinc-900/50 transition-colors">
+                                <td class="py-4 px-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://picsum.photos/seed/cmp-bose/48/48.jpg" alt="" class="w-10 h-10 rounded-lg object-cover" loading="lazy">
+                                        <div>
+                                            <div class="text-sm font-semibold">Bose QC Ultra</div>
+                                            <div class="text-[10px] text-zinc-500">Best ANC</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">8.8</span>/10</td>
+                                <td class="text-center py-4 px-4"><span class="text-orange-500 font-semibold">9.9</span>/10</td>
+                                <td class="text-center py-4 px-4 text-sm">7 hrs</td>
+                                <td class="text-center py-4 px-4 font-semibold">$249</td>
+                                <td class="text-center py-4 px-4"><a href="#" class="btn-affiliate text-white text-[10px] font-bold px-3 py-1.5 rounded" rel="nofollow sponsored">Buy</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog / Buying Guides -->
+        <section id="blog" class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex items-end justify-between mb-12">
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-orange-500">Buying Guides</span>
+                        <h2 class="text-3xl font-semibold tracking-tight mt-2 gradient-text">Shop Smarter, Not Harder</h2>
+                    </div>
+                    <a href="#" class="hidden md:inline-flex items-center gap-1 text-sm text-zinc-400 hover:text-orange-500 transition-colors">
+                        All Guides <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group md:row-span-2">
+                        <div class="relative">
+                            <img src="https://picsum.photos/seed/guide-laptop/800/600.jpg" alt="Ultimate laptop buying guide 2025" class="w-full h-64 md:h-80 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                            <div class="absolute bottom-0 left-0 right-0 p-6" style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                                <span class="badge-affiliate px-2 py-1 rounded text-white">Featured Guide</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Buying Guide</span>
+                                <span class="text-zinc-700">&#8226;</span>
+                                <span class="text-[10px] text-zinc-500">20 min read</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-3 group-hover:text-orange-500 transition-colors">
+                                <a href="#">The Ultimate Laptop Buying Guide 2025: Everything You Need to Know</a>
+                            </h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed mb-4">From processors to displays, RAM to storage - we break down every spec that matters so you can find the perfect laptop for your needs and budget.</p>
+                            <div class="flex items-center gap-4 text-xs text-zinc-500">
+                                <span class="flex items-center gap-1"><i data-lucide="clock" class="w-3 h-3"></i> Updated Jan 2025</span>
+                                <span class="flex items-center gap-1"><i data-lucide="eye" class="w-3 h-3"></i> 45K reads</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group flex flex-col sm:flex-row">
+                        <img src="https://picsum.photos/seed/guide-router/400/300.jpg" alt="Best WiFi routers guide" class="w-full sm:w-48 h-40 sm:h-auto object-cover flex-shrink-0" loading="lazy">
+                        <div class="p-5">
+                            <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Networking</span>
+                            <h4 class="text-sm font-semibold mt-2 mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">Best WiFi 7 Routers: Speed Tests and Real-World Performance</a>
+                            </h4>
+                            <p class="text-xs text-zinc-500 leading-relaxed">8 min read</p>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel rounded-xl overflow-hidden card-hover group flex flex-col sm:flex-row">
+                        <img src="https://picsum.photos/seed/guide-monitor/400/300.jpg" alt="Best 4K monitors guide" class="w-full sm:w-48 h-40 sm:h-auto object-cover flex-shrink-0" loading="lazy">
+                        <div class="p-5">
+                            <span class="text-[10px] uppercase tracking-wider text-orange-500 font-bold">Displays</span>
+                            <h4 class="text-sm font-semibold mt-2 mb-2 group-hover:text-orange-500 transition-colors">
+                                <a href="#">4K Monitor Buying Guide: OLED vs Mini-LED vs IPS</a>
+                            </h4>
+                            <p class="text-xs text-zinc-500 leading-relaxed">12 min read</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- AdSense Sidebar-style Ad -->
+        <div class="max-w-7xl mx-auto px-6 py-6">
+            <div class="ad-shimmer rounded-lg h-[600px] flex items-center justify-center border border-zinc-800 max-w-[300px] mx-auto">
+                <div class="text-center">
+                    <span class="text-xs text-zinc-600 uppercase tracking-widest block">Advertisement</span>
+                    <span class="text-[10px] text-zinc-700 mt-1 block">Google AdSense 300x600</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="py-20 relative">
+            <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at 50% 50%, rgba(249,115,22,0.05), transparent 60%);"></div>
+            <div class="max-w-2xl mx-auto px-6 text-center">
+                <div class="glass-panel rounded-2xl p-8 md:p-12">
+                    <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="mail" class="w-7 h-7 text-orange-500"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-semibold tracking-tight gradient-text mb-3">Never Miss a Smart Deal</h2>
+                    <p class="text-sm text-zinc-400 mb-8 max-w-md mx-auto">Join 50,000+ smart shoppers. Get weekly top picks, exclusive deals, and buying guides delivered to your inbox.</p>
+                    <form onsubmit="handleSubscribe(event)" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                        <input type="email" id="email-input" placeholder="Enter your email" required class="flex-1 bg-[#09090b] border border-zinc-800 rounded-lg px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-orange-500 transition-colors" aria-label="Email address">
+                        <button type="submit" class="btn-affiliate text-white text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-lg flex items-center justify-center gap-2 whitespace-nowrap">
+                            <i data-lucide="send" class="w-3.5 h-3.5"></i> Subscribe
+                        </button>
+                    </form>
+                    <p class="text-[10px] text-zinc-600 mt-4">No spam, ever. Unsubscribe anytime. We respect your privacy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Trust -->
+        <section id="about" class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-panel rounded-xl p-8 text-center card-hover">
+                        <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="shield-check" class="w-7 h-7 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Unbiased Reviews</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed">We purchase every product we review. No manufacturer influence, no paid placements. Just honest opinions.</p>
+                    </div>
+                    <div class="glass-panel rounded-xl p-8 text-center card-hover">
+                        <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="flask-conical" class="w-7 h-7 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Rigorous Testing</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed">Every product goes through our standardized testing protocol. Real-world usage, benchmarks, and long-term evaluation.</p>
+                    </div>
+                    <div class="glass-panel rounded-xl p-8 text-center card-hover">
+                        <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="heart" class="w-7 h-7 text-orange-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Reader First</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed">Our editorial team loyalty is to you, not brands. We will never recommend a product we would not use ourselves.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="#" class="flex items-center gap-2.5 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-orange-500 flex items-center justify-center">
+                            <i data-lucide="zap" class="w-4 h-4 text-white"></i>
+                        </div>
+                        <span class="text-lg font-semibold">Smart<span class="text-orange-500">Choice</span>Hub</span>
+                    </a>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-4">Your trusted source for honest product reviews and smart buying decisions since 2024.</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-9 h-9 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center hover:border-orange-500/30 hover:bg-orange-500/10 transition-all" aria-label="Facebook">
+                            <i data-lucide="facebook" class="w-4 h-4 text-zinc-400"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center hover:border-orange-500/30 hover:bg-orange-500/10 transition-all" aria-label="Twitter">
+                            <i data-lucide="twitter" class="w-4 h-4 text-zinc-400"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center hover:border-orange-500/30 hover:bg-orange-500/10 transition-all" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4 text-zinc-400"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center hover:border-orange-500/30 hover:bg-orange-500/10 transition-all" aria-label="YouTube">
+                            <i data-lucide="youtube" class="w-4 h-4 text-zinc-400"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Latest Reviews</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Buying Guides</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Deal Alerts</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Compare Products</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Gift Guides</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Audio and Headphones</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Laptops and Computers</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Smartphones</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Smart Home</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Gaming</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Affiliate Disclosure</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-orange-500 transition-colors">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-panel rounded-xl p-5 mb-8">
+                <p class="text-[11px] text-zinc-500 leading-relaxed">
+                    <strong class="text-zinc-400">Affiliate Disclosure:</strong> Smart Choice Hub is supported by its audience. When you purchase through links on our site, we may earn an affiliate commission at no extra cost to you. As an Amazon Associate, we earn from qualifying purchases. This helps us keep creating honest, in-depth reviews. Our editorial integrity is never compromised - we only recommend products we genuinely believe in. Prices and availability are subject to change. Product ratings are based on our independent testing methodology. <a href="#" class="text-orange-500 hover:underline">Learn more about how we test.</a>
+                </p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-8 border-t border-zinc-800/50">
+                <p class="text-xs text-zinc-600">&copy; 2025 Smart Choice Hub. All rights reserved.</p>
+                <p class="text-[10px] text-zinc-700">Made with <span class="text-orange-500">&#9829;</span> for smart shoppers everywhere</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-xl bg-orange-500 text-white flex items-center justify-center shadow-lg hover:bg-orange-600 transition-colors" aria-label="Back to top">
+        <i data-lucide="chevron-up" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-banner fixed bottom-0 left-0 right-0 z-50 p-4" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-panel rounded-xl p-5 flex flex-col sm:flex-row items-center gap-4">
+                <i data-lucide="cookie" class="w-5 h-5 text-orange-500 flex-shrink-0"></i>
+                <p class="text-sm text-zinc-400 flex-1">We use cookies to improve your experience and serve relevant ads. By continuing, you agree to our <a href="#" class="text-orange-500 hover:underline">Cookie Policy</a>.</p>
+                <div class="flex gap-2 flex-shrink-0">
+                    <button onclick="acceptCookies()" class="btn-affiliate text-white text-[10px] font-bold uppercase tracking-wider px-5 py-2 rounded-lg">Accept All</button>
+                    <button onclick="rejectCookies()" class="bg-zinc-800 text-zinc-400 text-[10px] font-bold uppercase tracking-wider px-5 py-2 rounded-lg hover:bg-zinc-700 transition-colors">Reject</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="fixed top-20 right-4 z-[70] flex flex-col gap-2"></div>
+
+    <!-- JavaScript -->
+    <script>
+        // FIX: Wrap in DOMContentLoaded to ensure DOM is ready
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+
+        window.addEventListener('scroll', function() {
+            var scrollTop = window.scrollY;
+            var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            var progress = (scrollTop / docHeight) * 100;
+            document.getElementById('reading-progress').style.width = progress + '%';
+            var btn = document.getElementById('back-to-top');
+            if (scrollTop > 500) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        });
+
+        function toggleSearch() {
+            var overlay = document.getElementById('search-overlay');
+            overlay.classList.toggle('active');
+            if (overlay.classList.contains('active')) {
+                setTimeout(function() {
+                    document.getElementById('search-input').focus();
+                }, 100);
+            }
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.getElementById('search-overlay').classList.remove('active');
+            }
+        });
+
+        var searchData = [
+            { title: 'Sony WF-1000XM5 Review', category: 'Audio', url: '#' },
+            { title: 'MacBook Pro M4 Max Review', category: 'Laptops', url: '#' },
+            { title: '7 Smart Home Gadgets That Save Money', category: 'Smart Home', url: '#' },
+            { title: 'iPad Pro vs Galaxy Tab S10', category: 'Tablets', url: '#' },
+            { title: 'JBL Charge 6 vs Bose SoundLink Flex', category: 'Audio', url: '#' },
+            { title: 'Robot Vacuums in 2025', category: 'Smart Home', url: '#' },
+            { title: 'Ultimate Laptop Buying Guide 2025', category: 'Guide', url: '#' },
+            { title: 'Best WiFi 7 Routers', category: 'Networking', url: '#' },
+            { title: '4K Monitor Buying Guide', category: 'Displays', url: '#' }
+        ];
+
+        function handleSearch(query) {
+            var resultsDiv = document.getElementById('search-results');
+            if (!query.trim()) {
+                resultsDiv.classList.add('hidden');
+                return;
+            }
+            var filtered = searchData.filter(function(item) {
+                return item.title.toLowerCase().indexOf(query.toLowerCase()) !== -1 ||
+                       item.category.toLowerCase().indexOf(query.toLowerCase()) !== -1;
+            });
+            if (filtered.length === 0) {
+                resultsDiv.innerHTML = '<div class="p-4 text-sm text-zinc-500">No results found.</div>';
+            } else {
+                var html = '';
+                for (var i = 0; i < filtered.length; i++) {
+                    html += '<a href="' + filtered[i].url + '" class="flex items-center gap-3 p-4 hover:bg-zinc-800 transition-colors border-b border-zinc-800/50 last:border-0" role="option">';
+                    html += '<div><div class="text-sm font-medium">' + filtered[i].title + '</div>';
+                    html += '<div class="text-[10px] text-zinc-500">' + filtered[i].category + '</div></div></a>';
+                }
+                resultsDiv.innerHTML = html;
+            }
+            resultsDiv.classList.remove('hidden');
+        }
+
+        function toggleMobileMenu() {
+            var menu = document.getElementById('mobile-menu');
+            var btn = document.getElementById('mobile-menu-btn');
+            var isOpen = menu.classList.toggle('active');
+            btn.setAttribute('aria-expanded', isOpen);
+            menu.setAttribute('aria-hidden', !isOpen);
+        }
+
+        function filterPosts(category, btn) {
+            var pills = document.querySelectorAll('.category-pill');
+            for (var i = 0; i < pills.length; i++) {
+                pills[i].classList.remove('active');
+                pills[i].setAttribute('aria-selected', 'false');
+            }
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+            var cards = document.querySelectorAll('#reviews-grid article');
+            for (var j = 0; j < cards.length; j++) {
+                if (category === 'all' || cards[j].getAttribute('data-category') === category) {
+                    cards[j].style.display = '';
+                    cards[j].style.animation = 'fadeInUp 0.4s ease-out forwards';
+                } else {
+                    cards[j].style.display = 'none';
+                }
+            }
+        }
+
+        function handleSubscribe(e) {
+            e.preventDefault();
+            var email = document.getElementById('email-input').value;
+            if (email) {
+                showToast('Welcome aboard! Check your inbox to confirm.', 'success');
+                document.getElementById('email-input').value = '';
+            }
+        }
+
+        function showToast(message, type) {
+            type = type || 'info';
+            var container = document.getElementById('toast-container');
+            var toast = document.createElement('div');
+            var bgColor = type === 'success' ? 'border-green-500/30 bg-green-500/10' : type === 'error' ? 'border-red-500/30 bg-red-500/10' : 'border-orange-500/30 bg-orange-500/10';
+            toast.className = 'toast glass-panel rounded-xl p-4 min-w-[280px] max-w-sm border ' + bgColor;
+            toast.innerHTML = '<div class="flex items-start gap-3"><span class="text-sm flex-1">' + message + '</span><button onclick="this.closest(\'.toast\').remove()" class="text-zinc-500 hover:text-white transition-colors flex-shrink-0" aria-label="Close"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>';
+            container.appendChild(toast);
+            requestAnimationFrame(function() {
+                toast.classList.add('show');
+            });
+            setTimeout(function() {
+                toast.classList.remove('show');
+                setTimeout(function() { toast.remove(); }, 300);
+            }, 4000);
+        }
+
+        function acceptCookies() {
+            document.getElementById('cookie-banner').classList.remove('show');
+            localStorage.setItem('cookies_accepted', 'true');
+            showToast('Cookie preferences saved.', 'success');
+        }
+
+        function rejectCookies() {
+            document.getElementById('cookie-banner').classList.remove('show');
+            localStorage.setItem('cookies_accepted', 'rejected');
+            showToast('Cookie preferences saved.', 'info');
+        }
+
+        setTimeout(function() {
+            if (!localStorage.getItem('cookies_accepted')) {
+                document.getElementById('cookie-banner').classList.add('show');
+            }
+        }, 2000);
+
+        function toggleDarkMode() {
+            // FIX: Updated message to be more accurate since dark mode is always on
+            showToast('Dark mode is permanently enabled on Smart Choice Hub!', 'info');
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('section').forEach(function(section) {
+            observer.observe(section);
+        });
+
+        document.querySelectorAll('a[rel*="sponsored"], .btn-affiliate').forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') {
+                    e.preventDefault();
+                    showToast('Affiliate link clicked! (Demo mode)', 'info');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
